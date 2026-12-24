@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mira Agent (Lite)"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp" />
+
+    <EditText
+        android:id="@+id/etApiKey"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Gemini API Key (অপশনাল - খালি রাখলে ডিফল্ট)"
+        android:inputType="textPassword" />
+
+    <Button
+        android:id="@+id/btnSaveKey"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="API Key সেভ করুন"
+        android:layout_marginTop="8dp" />
+
+    <Button
+        android:id="@+id/btnAccessibility"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="১. Accessibility পারমিশন অন করুন"
+        android:layout_marginTop="24dp" />
+
+    <Button
+        android:id="@+id/btnStartMira"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="২. Mira Agent চালু করুন"
+        android:layout_marginTop="12dp" />
+
+</LinearLayout>
